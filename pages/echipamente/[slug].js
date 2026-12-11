@@ -2,8 +2,8 @@ import Link from "next/link";
 import Seo from "../../components/Seo";
 import ProductGallery from "../../components/products/ProductGallery";
 import Reveal from "../../components/ui/Reveal";
-import { products, getProduct } from "../../data/products";
-import { specRows, suitableSegments, categoryId } from "../../lib/products";
+import { products, getProduct, formatPrice } from "../../data/products";
+import { specRows, suitableSegments } from "../../lib/products";
 import { productSchema, breadcrumbSchema } from "../../lib/schema";
 
 export default function ProductPage({ product, specs, segments }) {
@@ -23,11 +23,12 @@ export default function ProductPage({ product, specs, segments }) {
         jsonLd={[
           productSchema({
             name: product.name,
-            description: product.shortDescription,
+            description: product.description,
             path,
             images: product.images.map((image) => image.src.src),
             category: product.category,
             specs,
+            price: product.price,
           }),
           breadcrumbSchema([
             { name: "Acasă", path: "/" },
@@ -53,13 +54,14 @@ export default function ProductPage({ product, specs, segments }) {
               <h1 className="mt-4 font-serif text-4xl font-medium leading-[1.08] tracking-[-0.01em] sm:text-5xl">
                 {product.name}
               </h1>
-              {product.tagline && <p className="mt-4 font-serif text-xl italic text-muted-strong">{product.tagline}</p>}
-              <p className="mt-6 text-lg leading-relaxed text-muted-strong">{product.shortDescription}</p>
+              <p className="mt-4 font-serif text-xl italic text-muted-strong">{product.subtitle}</p>
+              <p className="mt-6 text-lg leading-relaxed text-muted-strong">{product.description}</p>
+              <p className="mt-8 font-serif text-4xl font-medium">{formatPrice(product.price)}</p>
               <Link
                 href={offerHref}
-                className="mt-10 inline-block rounded-sm bg-ink px-6 py-[14px] text-sm font-medium tracking-[0.03em] text-cream"
+                className="mt-8 inline-block rounded-sm bg-ink px-6 py-[14px] text-sm font-medium tracking-[0.03em] text-cream"
               >
-                Solicită o ofertă
+                Solicitați o ofertă
               </Link>
               <p className="mt-4 text-sm text-muted">Consultanța, instalarea și întreținerea sunt incluse.</p>
             </div>
@@ -89,10 +91,12 @@ export default function ProductPage({ product, specs, segments }) {
             {product.features.length > 0 && (
               <Reveal as="section">
                 <h2 className="mb-8 font-serif text-3xl font-medium sm:text-4xl">Caracteristici</h2>
-                <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+                <ul className="flex flex-wrap gap-2.5">
                   {product.features.map((feature) => (
-                    <li key={feature} className="flex gap-3 text-[15px] leading-relaxed text-muted-strong">
-                      <span aria-hidden="true" className="mt-[0.7em] h-px w-4 shrink-0 bg-coral" />
+                    <li
+                      key={feature}
+                      className="rounded-full border border-line-dark/40 bg-cream px-4 py-2 text-sm text-muted-strong"
+                    >
                       {feature}
                     </li>
                   ))}
@@ -104,16 +108,6 @@ export default function ProductPage({ product, specs, segments }) {
               <h2 className="mb-8 font-serif text-3xl font-medium sm:text-4xl">Potrivit pentru</h2>
               {segments.length > 0 ? (
                 <ul className="flex flex-wrap gap-3">
-                  {(product.extraCategories || []).map((category) => (
-                    <li key={category}>
-                      <Link
-                        href={`/echipamente#${categoryId(category)}`}
-                        className="inline-block rounded-sm border border-line-dark/50 px-4 py-2 font-serif text-lg transition-colors hover:border-ink hover:opacity-100"
-                      >
-                        {category}
-                      </Link>
-                    </li>
-                  ))}
                   {segments.map((segment) => (
                     <li key={segment.slug}>
                       <Link
@@ -127,7 +121,7 @@ export default function ProductPage({ product, specs, segments }) {
                 </ul>
               ) : (
                 <p className="text-[15px] leading-relaxed text-muted-strong">
-                  Spații mici, de până la {product.coverageM2Max} m²: birou, hol, baie sau dormitor.
+                  Spații mici, de până la {product.coverageM2Max} m²: birou, hol, baie, dormitor sau mașină.
                 </p>
               )}
             </Reveal>
@@ -138,14 +132,14 @@ export default function ProductPage({ product, specs, segments }) {
       <div className="px-5 py-16 sm:px-8 sm:py-20 lg:px-14">
         <div className="mx-auto flex max-w-6xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
           <p className="max-w-2xl font-serif text-2xl font-medium leading-snug sm:text-3xl">
-            Nu ești sigur ce echipament ți se potrivește? Te ajutăm să alegi.
+            Nu sunteți sigur ce echipament vi se potrivește? Vă ajutăm să alegeți.
           </p>
           <div className="flex flex-wrap items-center gap-6">
             <Link
               href={offerHref}
               className="inline-block rounded-sm bg-ink px-6 py-[14px] text-sm font-medium tracking-[0.03em] text-cream"
             >
-              Solicită o ofertă
+              Solicitați o ofertă
             </Link>
             <Link href="/echipamente" className="link-arrow text-sm">
               Toate echipamentele

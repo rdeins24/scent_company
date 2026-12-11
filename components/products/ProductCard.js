@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-// Card de produs (DESIGN-SYSTEM.md §12): imagine fără chenar, titlu serif, acoperire, link „Detalii”.
+// Card de produs (DESIGN-SYSTEM.md §12): imagine fără chenar, titlu serif, acoperire, prețul și link „Află mai mult”.
 export default function ProductCard({ product, headingLevel = "h3" }) {
   const Heading = headingLevel;
   const href = `/echipamente/${product.slug}`;
@@ -25,13 +25,14 @@ export default function ProductCard({ product, headingLevel = "h3" }) {
       <Heading className="mt-5 font-serif text-xl font-medium">
         <Link href={href}>{product.name}</Link>
       </Heading>
+      {product.price && <p className="mt-1 font-serif text-lg">{product.price}</p>}
       {product.coverage && (
         <p className="mt-1.5 text-sm text-muted-strong">
           <span className="text-muted">Acoperire:</span> {product.coverage}
         </p>
       )}
-      <Link href={href} className="link-arrow mt-4 self-start text-sm" aria-label={`Detalii despre ${product.name}`}>
-        Detalii →
+      <Link href={href} className="link-arrow mt-4 self-start text-sm" aria-label={`Aflați mai mult despre ${product.name}`}>
+        Află mai mult →
       </Link>
     </article>
   );

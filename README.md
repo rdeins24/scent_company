@@ -16,26 +16,14 @@ Stack: Next.js 14 (pages router), Tailwind CSS, găzduit pe Vercel.
 
 ## Catalogul de echipamente
 
-Datele produselor (`data/products.ts`), pozele (`public/assets/products/`) și catalogul PDF
-public (`public/catalog-scentio-milano.pdf`) se generează din catalogul PDF sursă,
-cu scripturile din `scripts/catalog/` (Python 3.10+).
+Din decembrie 2026, datele produselor se întrețin manual după catalogul oficial
+„Catalog de nebulizatoare profesionale”:
 
-```bash
-# o singură dată
-python -m venv scripts/catalog/.venv
-scripts/catalog/.venv/Scripts/pip install -r scripts/catalog/requirements.txt   # Windows
-# (macOS / Linux: scripts/catalog/.venv/bin/pip ...)
+- `data/products.ts`: texte, specificații, prețuri (EUR; `null` = „Preț la cerere”) și poze;
+- `public/assets/products/`: pozele produselor, decupate din catalog;
+- `public/assets/catalog/`: fotografiile de deschidere ale categoriilor;
+- `public/catalog-scentio-milano.pdf`: catalogul oficial, comprimat, pentru descărcare.
 
-# 1. pune catalogul sursă (PDF) în folderul catalog/ (ignorat de git)
-# 2. rulează, în ordine (cu python-ul din .venv):
-python scripts/catalog/extract.py         # text + poze din PDF -> scripts/catalog/.work/
-python scripts/catalog/build_products.py  # corecturi -> data/products.ts
-python scripts/catalog/images.py          # decupare marcaj + WebP -> public/assets/products/
-python scripts/catalog/make_catalog.py    # data/products.ts -> public/catalog-scentio-milano.pdf
-```
-
-- Corecturile de text, categoriile și excepțiile (de ex. AirZen) sunt în `build_products.py`;
-  jurnalul ultimei rulări e în `scripts/catalog/.work/corrections.log`.
-- Dacă modifici doar `data/products.ts` sau datele de contact din `lib/site.js`,
-  rulează numai `make_catalog.py` ca PDF-ul să rămână sincronizat cu site-ul.
-- Catalogul PDF public nu conține prețuri.
+Când catalogul se schimbă, actualizează aceste fișiere și rulează `npm run build`.
+Scripturile vechi din `scripts/catalog/` lucrau după catalogul anterior; **nu le rula**,
+pentru că ar suprascrie `data/products.ts` cu datele vechi.

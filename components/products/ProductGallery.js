@@ -8,7 +8,7 @@ export default function ProductGallery({ images, name }) {
 
   return (
     <div>
-      <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-cream-alt">
+      <div className="relative aspect-square overflow-hidden rounded-xl bg-cream-alt">
         <Image
           key={current.src.src}
           src={current.src}
@@ -17,7 +17,7 @@ export default function ProductGallery({ images, name }) {
           priority={active === 0}
           placeholder="blur"
           sizes="(min-width: 1024px) 50vw, 100vw"
-          className="object-contain"
+          className="object-cover"
         />
       </div>
       {images.length > 1 && (
