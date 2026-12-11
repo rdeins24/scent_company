@@ -71,7 +71,7 @@ export default function CatalogRow({ product, priority = false }) {
         </dl>
 
         <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-5">
-          <p className="font-serif text-3xl font-medium">{product.price}</p>
+          {product.price && <p className="font-serif text-3xl font-medium">{product.price}</p>}
           <Link
             href={href}
             className="inline-block rounded-sm bg-ink px-6 py-[13px] text-sm font-medium tracking-[0.03em] text-cream"

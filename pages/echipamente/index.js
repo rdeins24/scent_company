@@ -5,6 +5,7 @@ import DemoBlock from "../../components/sections/DemoBlock";
 import Reveal from "../../components/ui/Reveal";
 import CatalogRow from "../../components/products/CatalogRow";
 import { productsByCategory } from "../../lib/products";
+import { SHOW_PRICES } from "../../data/products";
 import { breadcrumbSchema } from "../../lib/schema";
 import { site } from "../../lib/site";
 
@@ -13,7 +14,7 @@ export default function Echipamente({ groups }) {
     <div className="dore bg-cream text-ink">
       <Seo
         title="Difuzoare de Parfum Profesionale | Scentio Milano"
-        description="Catalogul de difuzoare de parfum Scentio Milano: echipamente pentru afaceri, casă și spații mari, cu prețuri. Instalare și întreținere în Moldova."
+        description="Catalogul de difuzoare de parfum Scentio Milano: echipamente pentru afaceri, casă și spații mari. Instalare și întreținere în Moldova."
         path="/echipamente"
         jsonLd={[breadcrumbSchema([{ name: "Acasă", path: "/" }, { name: "Echipamente", path: "/echipamente" }])]}
       />
@@ -24,13 +25,16 @@ export default function Echipamente({ groups }) {
         description="De la difuzoare discrete pentru un birou până la sisteme HVAC pentru mii de metri pătrați. Alegem împreună echipamentul potrivit spațiului dumneavoastră, îl instalăm și ne ocupăm de întreținere."
       >
         <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-5">
-          <a
-            href={site.catalogPdf}
-            download
-            className="inline-block rounded-sm border border-line-dark px-6 py-[14px] text-sm tracking-[0.03em] text-ink"
-          >
-            Descarcă catalogul (PDF)
-          </a>
+          {/* Catalogul PDF conține prețuri: îl oferim doar când prețurile sunt afișate și pe site */}
+          {SHOW_PRICES && (
+            <a
+              href={site.catalogPdf}
+              download
+              className="inline-block rounded-sm border border-line-dark px-6 py-[14px] text-sm tracking-[0.03em] text-ink"
+            >
+              Descarcă catalogul (PDF)
+            </a>
+          )}
           <nav aria-label="Categorii de echipamente" className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
             {groups.map(({ id, title }) => (
               <a key={id} href={`#${id}`} className="link-arrow">

@@ -110,7 +110,7 @@ export const products: Product[] = [
     images: [{ src: aerisProBlackImg, alt: "Difuzor de parfum Aeris Pro Black, turn vertical negru lângă un perete din lemn" }],
     seo: {
       title: "Aeris Pro Black – Difuzor de parfum comercial | Scentio Milano",
-      description: "Aeris Pro Black: difuzor de parfum de podea pentru spații de până la 900 m², rezervor de 1.000 ml. € 290. Instalare și întreținere în Moldova.",
+      description: "Aeris Pro Black: difuzor de parfum de podea pentru spații de până la 900 m², rezervor de 1.000 ml. Instalare și întreținere în Moldova.",
     },
   },
   {
@@ -142,7 +142,7 @@ export const products: Product[] = [
     images: [{ src: aerisProGoldImg, alt: "Difuzor de parfum Aeris Pro Gold, turn vertical auriu lângă un perete din lemn" }],
     seo: {
       title: "Aeris Pro Gold – Difuzor de parfum comercial | Scentio Milano",
-      description: "Aeris Pro Gold: difuzor de parfum de podea, finisaj auriu, pentru spații de până la 900 m², rezervor de 1.000 ml. € 290. Instalare în Moldova.",
+      description: "Aeris Pro Gold: difuzor de parfum de podea, finisaj auriu, pentru spații de până la 900 m², rezervor de 1.000 ml. Instalare în Moldova.",
     },
   },
   {
@@ -176,7 +176,7 @@ export const products: Product[] = [
     ],
     seo: {
       title: "Aeris Zen – Difuzor de parfum de podea | Scentio Milano",
-      description: "Aeris Zen: difuzor de parfum de podea, alb sau negru, pentru spații de până la 450 m², rezervor de 900 ml. € 280. Instalare în Moldova.",
+      description: "Aeris Zen: difuzor de parfum de podea, alb sau negru, pentru spații de până la 450 m², rezervor de 900 ml. Instalare în Moldova.",
     },
   },
   {
@@ -210,7 +210,7 @@ export const products: Product[] = [
     ],
     seo: {
       title: "Aeris Max – Difuzor de parfum pentru spații mari | Scentio Milano",
-      description: "Aeris Max: difuzor de parfum cu ecran tactil, pentru spații de până la 2.500 m³, montaj pe perete, podea sau HVAC. € 249. Instalare în Moldova.",
+      description: "Aeris Max: difuzor de parfum cu ecran tactil, pentru spații de până la 2.500 m³, montaj pe perete, podea sau HVAC. Instalare în Moldova.",
     },
   },
   {
@@ -244,7 +244,7 @@ export const products: Product[] = [
     ],
     seo: {
       title: "Enjoy Mood 3.0 – Difuzor de parfum profesional | Scentio Milano",
-      description: "Enjoy Mood 3.0: difuzor de parfum compact pentru spații de până la 500 m³, flacon de 950 ml, control prin aplicație. € 580. Instalare în Moldova.",
+      description: "Enjoy Mood 3.0: difuzor de parfum compact pentru spații de până la 500 m³, flacon de 950 ml, control prin aplicație. Instalare în Moldova.",
     },
   },
   {
@@ -275,7 +275,7 @@ export const products: Product[] = [
     images: [{ src: aerisPrimeImg, alt: "Difuzor de parfum Aeris Prime, carcasă neagră din metal, pe o masă din lemn" }],
     seo: {
       title: "Aeris Prime – Difuzor de parfum HVAC | Scentio Milano",
-      description: "Aeris Prime: difuzor de parfum din metal pentru HVAC, perete sau podea, spații de până la 300 m², rezervor de 500 ml. € 280. Instalare în Moldova.",
+      description: "Aeris Prime: difuzor de parfum din metal pentru HVAC, perete sau podea, spații de până la 300 m², rezervor de 500 ml. Instalare în Moldova.",
     },
   },
   {
@@ -309,7 +309,7 @@ export const products: Product[] = [
     ],
     seo: {
       title: "Aeris One – Difuzor de parfum de perete | Scentio Milano",
-      description: "Aeris One: difuzor de parfum de perete cu detalii din cupru, pentru spații de până la 30 m², pe baterii sau USB-C. € 129. Instalare în Moldova.",
+      description: "Aeris One: difuzor de parfum de perete cu detalii din cupru, pentru spații de până la 30 m², pe baterii sau USB-C. Instalare în Moldova.",
     },
   },
   {
@@ -338,7 +338,7 @@ export const products: Product[] = [
     images: [{ src: aerisOasisHexImg, alt: "Difuzor de parfum Aeris Oasis Hex, hexagonal negru cu auriu, montat pe perete" }],
     seo: {
       title: "Aeris Oasis Hex – Difuzor de parfum inteligent | Scentio Milano",
-      description: "Aeris Oasis Hex: difuzor de parfum inteligent, ultra-silențios, cu alerte automate, pentru spații de până la 150 m². € 350. Instalare în Moldova.",
+      description: "Aeris Oasis Hex: difuzor de parfum inteligent, ultra-silențios, cu alerte automate, pentru spații de până la 150 m². Instalare în Moldova.",
     },
   },
 
@@ -371,7 +371,7 @@ export const products: Product[] = [
     images: [{ src: aerisOneCompactImg, alt: "Difuzor de parfum Aeris One Compact, negru lucios, pe un blat de piatră" }],
     seo: {
       title: "Aeris One Compact – Difuzor de parfum pentru casă | Scentio Milano",
-      description: "Aeris One Compact: difuzor de parfum de perete pentru living, dormitor, hol sau baie, până la 30 m², pe baterie sau USB. € 129. Livrare în Moldova.",
+      description: "Aeris One Compact: difuzor de parfum de perete pentru living, dormitor, hol sau baie, până la 30 m², pe baterie sau USB. Livrare în Moldova.",
     },
   },
   {
@@ -401,7 +401,7 @@ export const products: Product[] = [
     images: [{ src: aerisMiniImg, alt: "Difuzor de parfum portabil Aeris Mini, cilindru închis la culoare cu inel de lumină, pe o masă" }],
     seo: {
       title: "Aeris Mini – Difuzor de parfum portabil | Scentio Milano",
-      description: "Aeris Mini: difuzor de parfum portabil pentru birou, casă și mașină, baterie USB-C, senzor de mișcare, până la 15 m². € 75. Livrare în Moldova.",
+      description: "Aeris Mini: difuzor de parfum portabil pentru birou, casă și mașină, baterie USB-C, senzor de mișcare, până la 15 m². Livrare în Moldova.",
     },
   },
 
@@ -434,11 +434,15 @@ export const products: Product[] = [
     images: [{ src: aerisUltraImg, alt: "Sistem de parfumare HVAC Aeris Ultra, cu logo Scentio Milano și două flacoane albe de 2,5 litri" }],
     seo: {
       title: "Aeris Ultra – Sistem de parfumare HVAC | Scentio Milano",
-      description: "Aeris Ultra: sistem de parfumare HVAC pentru spații de până la 1.700 m², cu două flacoane de 2,5 L. Preț la cerere. Instalare în Moldova.",
+      description: "Aeris Ultra: sistem de parfumare HVAC pentru spații de până la 1.700 m², cu două flacoane de 2,5 L. Instalare în Moldova.",
     },
   },
 ];
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 
-export const formatPrice = (price: number | null) => (price === null ? "Preț la cerere" : `€ ${price}`);
+// Prețurile sunt ascunse deocamdată pe site; pentru a le afișa, schimbă în true.
+export const SHOW_PRICES = false;
+
+export const formatPrice = (price: number | null) =>
+  !SHOW_PRICES ? null : price === null ? "Preț la cerere" : `€ ${price}`;

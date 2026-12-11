@@ -2,7 +2,7 @@ import Link from "next/link";
 import Seo from "../../components/Seo";
 import ProductGallery from "../../components/products/ProductGallery";
 import Reveal from "../../components/ui/Reveal";
-import { products, getProduct, formatPrice } from "../../data/products";
+import { products, getProduct, formatPrice, SHOW_PRICES } from "../../data/products";
 import { specRows, suitableSegments } from "../../lib/products";
 import { productSchema, breadcrumbSchema } from "../../lib/schema";
 
@@ -28,7 +28,7 @@ export default function ProductPage({ product, specs, segments }) {
             images: product.images.map((image) => image.src.src),
             category: product.category,
             specs,
-            price: product.price,
+            price: SHOW_PRICES ? product.price : null,
           }),
           breadcrumbSchema([
             { name: "Acasă", path: "/" },
@@ -56,7 +56,7 @@ export default function ProductPage({ product, specs, segments }) {
               </h1>
               <p className="mt-4 font-serif text-xl italic text-muted-strong">{product.subtitle}</p>
               <p className="mt-6 text-lg leading-relaxed text-muted-strong">{product.description}</p>
-              <p className="mt-8 font-serif text-4xl font-medium">{formatPrice(product.price)}</p>
+              {formatPrice(product.price) && <p className="mt-8 font-serif text-4xl font-medium">{formatPrice(product.price)}</p>}
               <Link
                 href={offerHref}
                 className="mt-8 inline-block rounded-sm bg-ink px-6 py-[14px] text-sm font-medium tracking-[0.03em] text-cream"
