@@ -19,9 +19,13 @@ const movedPages = [
   ["/blog/1", "/blog/ghid-marketing-olfactiv-pentru-afaceri"],
   ["/blog/2", "/blog/marketing-olfactiv-in-hoteluri"],
   ["/blog/3", "/blog/marketing-olfactiv-in-restaurante"],
-  // Catalogul din decembrie 2026: Aeris Pro e împărțit pe culori, AirZen devine Aeris Zen, Enjoy Mood 2.0 a ieșit din catalog
+  // Catalogul din decembrie 2026: produsele cu două culori au listări separate, AirZen devine Aeris Zen, Enjoy Mood 2.0 a ieșit din catalog
   ["/echipamente/aeris-pro", "/echipamente/aeris-pro-black"],
-  ["/echipamente/airzen", "/echipamente/aeris-zen"],
+  ["/echipamente/airzen", "/echipamente/aeris-zen-white"],
+  ["/echipamente/aeris-zen", "/echipamente/aeris-zen-white"],
+  ["/echipamente/aeris-max", "/echipamente/aeris-max-white"],
+  ["/echipamente/enjoy-mood-3", "/echipamente/enjoy-mood-3-black"],
+  ["/echipamente/aeris-one", "/echipamente/aeris-one-white"],
   ["/echipamente/enjoy-mood-2", "/echipamente"],
 ];
 
